@@ -1,0 +1,22 @@
+# Netlify/Vercel headers configuration
+# This file is used by Netlify and similar platforms
+
+/*.js
+  Content-Type: application/javascript
+  X-Content-Type-Options: nosniff
+
+/*.mjs
+  Content-Type: application/javascript
+  X-Content-Type-Options: nosniff
+
+/*.wasm
+  Content-Type: application/wasm
+  X-Content-Type-Options: nosniff
+
+/*.json
+  Content-Type: application/json
+  X-Content-Type-Options: nosniff
+
+/*.css
+  Content-Type: text/css
+  X-Content-Type-Options: nosniff

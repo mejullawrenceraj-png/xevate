@@ -1,0 +1,12 @@
+Quick Git Commands for GitHub Upload:
+
+1. Create a new repository named "Xevate" on GitHub (https://github.com/new)
+
+2. After creating the repository, run these commands:
+
+   git remote add origin https://github.com/YOUR_USERNAME/Xevate.git
+   git push -u origin main
+
+   (Replace YOUR_USERNAME with your actual GitHub username)
+
+That's it! Your code will be uploaded to GitHub.
